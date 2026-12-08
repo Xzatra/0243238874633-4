@@ -1,0 +1,2 @@
+- Keep section-edge wave treatments in BrandWave.tsx and select them from page layouts; shared geometry keeps brand transitions consistent without changing the original supplied artwork.
+- Keep About scroll photography in AboutPhoto with clipped overscan, viewport-aware updates and reduced-motion support; this adds depth without moving copy or altering the approved section layout.

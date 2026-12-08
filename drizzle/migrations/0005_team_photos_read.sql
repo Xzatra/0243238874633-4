@@ -1,0 +1,1 @@
+CREATE POLICY "Admins read team photos" ON storage.objects FOR SELECT TO authenticated USING (bucket_id = 'team-photos' AND public.has_role(auth.uid(), 'admin'));

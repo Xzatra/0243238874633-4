@@ -1,0 +1,1 @@
+ALTER TABLE public.brief_drafts ADD COLUMN supports text[] NOT NULL DEFAULT '{}';

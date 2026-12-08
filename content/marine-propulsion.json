@@ -1,0 +1,170 @@
+[
+  {
+    "title": "In Brief",
+    "blocks": [
+      { "type": "paragraph", "text": "The marine fuel transition is real." },
+      { "type": "paragraph", "text": "The outcome is not settled.", "emphasis": ["The outcome is not settled."] },
+      { "type": "paragraph", "text": "Methanol has moved furthest toward commercial adoption among the newer alternatives. Ammonia and hydrogen are progressing, but both introduce significant safety, infrastructure and vessel-design challenges. Hybrid systems offer something different: the ability to improve efficiency and retain flexibility without betting the entire vessel on one future fuel." },
+      { "type": "paragraph", "text": "DNV's 2026 Maritime Forecast to 2050 puts the challenge in stark terms. Ships ordered today may still be operating beyond 2050, while many of the regulations, fuel markets and technologies that will determine their economics are still evolving.", "emphasis": ["Ships ordered today may still be operating beyond 2050"] },
+      { "type": "paragraph", "text": "So the strategic question has changed." },
+      { "type": "paragraph", "text": "It is no longer:" },
+      { "type": "paragraph", "text": "Which fuel will win?", "emphasis": ["Which fuel will win?"] },
+      { "type": "paragraph", "text": "It is:" },
+      { "type": "paragraph", "text": "How do you make a 20-year vessel decision when nobody knows the final answer?", "emphasis": ["How do you make a 20-year vessel decision when nobody knows the final answer?"] }
+    ]
+  },
+  {
+    "title": "The Real Risk Is Lock-In",
+    "blocks": [
+      { "type": "paragraph", "text": "Fuel choice is no longer just an engine-room decision." },
+      { "type": "paragraph", "text": "It can influence the architecture of the entire vessel.", "emphasis": ["It can influence the architecture of the entire vessel."] },
+      { "type": "paragraph", "text": "Tank volume. Range. Machinery arrangement. Deck or cargo space. Ventilation. Fire protection. Electrical systems. Crew requirements. Bunkering. Maintenance. Capital cost." },
+      { "type": "paragraph", "text": "By the time propulsion is treated as a late-stage equipment decision, some of the most important compromises may already have been made." },
+      { "type": "paragraph", "text": "That is why the strongest question is not:" },
+      { "type": "paragraph", "text": "What technology should we install?" },
+      { "type": "paragraph", "text": "It is:" },
+      { "type": "paragraph", "text": "What does this vessel need to do for the next two decades, and how much uncertainty does the design need to survive?", "emphasis": ["What does this vessel need to do for the next two decades, and how much uncertainty does the design need to survive?"] },
+      { "type": "paragraph", "text": "That distinction matters." }
+    ]
+  },
+  {
+    "title": "Methanol Has Momentum",
+    "blocks": [
+      { "type": "paragraph", "text": "Of the emerging options, methanol has moved furthest toward commercial scale." },
+      { "type": "paragraph", "text": "DNV reports more than 450 methanol-capable vessels in operation or on order, with technical solutions now available across major vessel types. Ship-related technical barriers have fallen considerably.", "emphasis": ["more than 450 methanol-capable vessels in operation or on order"] },
+      { "type": "paragraph", "text": "That makes methanol increasingly credible for owners making near-term newbuild decisions." },
+      { "type": "paragraph", "text": "But there is an important catch." },
+      { "type": "paragraph", "text": "A methanol-capable vessel is not automatically a low-carbon vessel.", "emphasis": ["A methanol-capable vessel is not automatically a low-carbon vessel."] },
+      { "type": "paragraph", "text": "The emissions benefit depends on how the methanol is produced." },
+      { "type": "paragraph", "text": "Fossil methanol and low-GHG bio or e-methanol are very different propositions." },
+      { "type": "paragraph", "text": "The harder commercial question is therefore not whether the engine can burn it." },
+      { "type": "paragraph", "text": "It is whether enough low-GHG methanol will be available in the right ports, at the right price, over the life of the vessel." },
+      { "type": "paragraph", "text": "DNV's 2026 forecast identifies fuel availability and cost as major uncertainties in the transition and notes that future demand could vary enormously depending on regulation." },
+      { "type": "paragraph", "text": "Technology readiness does not guarantee fuel readiness.", "emphasis": ["Technology readiness does not guarantee fuel readiness."] },
+      { "type": "image", "visual": "bunkering-hoses", "align": "center", "caption": "Bunkering connections alongside a vessel. Fuel availability in the right ports is now part of the vessel design conversation." }
+    ]
+  },
+  {
+    "title": "Ammonia Changes More Than the Engine",
+    "blocks": [
+      { "type": "paragraph", "text": "Ammonia has significant appeal because the molecule contains no carbon." },
+      { "type": "paragraph", "text": "It also introduces a very different risk profile." },
+      { "type": "image", "visual": "fuel-tanks", "align": "left", "caption": "Alternative fuels bring new containment, ventilation and monitoring demands." },
+      { "type": "paragraph", "text": "Ammonia is toxic. Its use affects containment, ventilation, leak detection, emergency response, bunkering procedures, machinery arrangements and crew competence.", "emphasis": ["Ammonia is toxic."] },
+      { "type": "paragraph", "text": "DNV says both ammonia and hydrogen require increased attention to safety during vessel design, construction and operation, while the regulatory environment continues to mature." },
+      { "type": "paragraph", "text": "The industry is progressing. In 2026, IMO work also advanced safety guidance and seafarer-training provisions for alternative fuels, including ammonia." },
+      { "type": "paragraph", "text": "But the wider point for owners is important:" },
+      { "type": "paragraph", "text": "A propulsion choice can change the operating model of the vessel.", "emphasis": ["A propulsion choice can change the operating model of the vessel."] },
+      { "type": "paragraph", "text": "If the fuel changes training, emergency procedures, port requirements and onboard systems, those implications belong in the business case from the beginning." }
+    ]
+  },
+  {
+    "title": "Hydrogen Could Be Powerful Where the Operation Fits",
+    "blocks": [
+      { "type": "paragraph", "text": "Hydrogen offers compelling zero-emission potential." },
+      { "type": "paragraph", "text": "Its challenge is physical." },
+      { "type": "paragraph", "text": "Storage, containment and energy density can impose substantial design penalties compared with conventional fuels." },
+      { "type": "paragraph", "text": "That makes the operating profile critical." },
+      { "type": "paragraph", "text": "Hydrogen may make considerably more sense for vessels with:" },
+      { "type": "list", "items": ["shorter routes", "predictable duty cycles", "regular access to refuelling", "limited range requirements", "known port infrastructure"] },
+      { "type": "paragraph", "text": "That can make applications such as ferries, harbour craft and selected workboats particularly interesting." },
+      { "type": "paragraph", "text": "DNV reported in 2026 that seven hydrogen-fuelled vessels were operating with another 30 in the orderbook, while highlighting leakage, ignition and high-pressure or cryogenic storage as important safety barriers." },
+      { "type": "paragraph", "text": "Hydrogen is not irrelevant because it is difficult." },
+      { "type": "paragraph", "text": "It is simply highly application dependent.", "emphasis": ["It is simply highly application dependent."] }
+    ]
+  },
+  {
+    "title": "Hybrid Does Not Need to Win the Fuel Debate",
+    "blocks": [
+      { "type": "paragraph", "text": "Hybrid propulsion is strategically interesting for a different reason." },
+      { "type": "paragraph", "text": "It does not necessarily require an owner to predict one winning fuel.", "emphasis": ["It does not necessarily require an owner to predict one winning fuel."] },
+      { "type": "image", "visual": "hybrid-vessel", "align": "right", "caption": "Hybrid architectures combine batteries, engines and shore power around the actual duty cycle." },
+      { "type": "paragraph", "text": "Hybrid architectures can combine batteries, conventional engines, shore power, fuel cells or alternative-fuel systems around the actual duty cycle of the vessel." },
+      { "type": "paragraph", "text": "Consider the difference between:" },
+      { "type": "paragraph", "text": "A deep-sea vessel operating continuously at relatively stable loads." },
+      { "type": "paragraph", "text": "A workboat spending significant periods manoeuvring, idling and operating at variable power." },
+      { "type": "paragraph", "text": "A ferry repeating the same short route every day." },
+      { "type": "paragraph", "text": "Those are completely different energy problems." },
+      { "type": "paragraph", "text": "A propulsion architecture designed around the duty cycle can be more valuable than simply adopting whichever technology is receiving the most attention.", "emphasis": ["A propulsion architecture designed around the duty cycle can be more valuable than simply adopting whichever technology is receiving the most attention."] },
+      { "type": "paragraph", "text": "Sometimes flexibility is the technology advantage.", "emphasis": ["Sometimes flexibility is the technology advantage."] }
+    ]
+  },
+  {
+    "title": "The Question Owners Should Be Asking Now",
+    "blocks": [
+      { "type": "subheading", "text": "What are we willing to lock in for the next 20 years?" },
+      { "type": "paragraph", "text": "That may be the most important question in this entire discussion." },
+      { "type": "paragraph", "text": "DNV's 2026 forecast recommends evaluating fleet strategies across multiple possible regulatory futures rather than depending on one prediction." },
+      { "type": "paragraph", "text": "For a new vessel, that could mean considering:" },
+      { "type": "list", "items": ["dual-fuel capability", "fuel-ready design", "electrical capacity for future upgrades", "modular machinery", "realistic conversion pathways", "battery integration", "space for future systems"] },
+      { "type": "image", "visual": "methanol-vessel", "align": "right", "caption": "The fuel and systems decisions made before the specification is locked will remain onboard for decades." },
+      { "type": "paragraph", "text": "But there is another side to this." },
+      { "type": "paragraph", "text": "Future-proofing is not free.", "emphasis": ["Future-proofing is not free."] },
+      { "type": "paragraph", "text": "Unused volume, additional equipment, oversized systems and unnecessary complexity all carry cost." },
+      { "type": "paragraph", "text": "A vessel should not be loaded with every conceivable future technology simply so it can be described as \u201cfuture ready.\u201d" },
+      { "type": "paragraph", "text": "The objective is not maximum flexibility." },
+      { "type": "paragraph", "text": "It is:" },
+      { "type": "paragraph", "text": "Commercially intelligent flexibility.", "emphasis": ["Commercially intelligent flexibility."] },
+      { "type": "paragraph", "text": "Build in optionality where it has a credible chance of creating value." },
+      { "type": "paragraph", "text": "Do not pay for theoretical flexibility that the operation is unlikely to use." },
+      { "type": "paragraph", "text": "That is a much harder decision." },
+      { "type": "paragraph", "text": "It is also a much better one." }
+    ]
+  },
+  {
+    "title": "Regulation Is Moving Too",
+    "blocks": [
+      { "type": "paragraph", "text": "The regulatory environment remains unsettled." },
+      { "type": "paragraph", "text": "The IMO Net-Zero Framework has been designed around two major mechanisms: a global fuel standard based on lifecycle GHG intensity and a GHG pricing mechanism. The framework was approved in principle, but formal adoption discussions were adjourned while Member States continued work toward consensus." },
+      { "type": "paragraph", "text": "DNV's 2026 outlook therefore models multiple regulatory futures rather than assuming one outcome." },
+      { "type": "paragraph", "text": "For owners, that uncertainty is not a reason to wait indefinitely." },
+      { "type": "paragraph", "text": "A vessel ordered today will operate through multiple regulatory cycles.", "emphasis": ["A vessel ordered today will operate through multiple regulatory cycles."] },
+      { "type": "paragraph", "text": "The objective is to make sure the asset still performs commercially when the environment around it changes." }
+    ]
+  },
+  {
+    "title": "The Global Ocean View",
+    "blocks": [
+      { "type": "subheading", "text": "The Biggest Risk May Be Designing for Certainty" },
+      { "type": "paragraph", "text": "The marine industry naturally wants an answer." },
+      { "type": "paragraph", "text": "Methanol?" },
+      { "type": "paragraph", "text": "Ammonia?" },
+      { "type": "paragraph", "text": "Hydrogen?" },
+      { "type": "paragraph", "text": "Hybrid?" },
+      { "type": "paragraph", "text": "But the market may not give owners one universal answer." },
+      { "type": "paragraph", "text": "And it may not need to." },
+      { "type": "paragraph", "text": "Start somewhere more useful." },
+      { "type": "paragraph", "text": "What does the vessel actually need to do?" },
+      { "type": "paragraph", "text": "Where does it operate?" },
+      { "type": "paragraph", "text": "What is its duty cycle?" },
+      { "type": "paragraph", "text": "How much range does it need?" },
+      { "type": "paragraph", "text": "What infrastructure exists along that route?" },
+      { "type": "paragraph", "text": "What does downtime cost?" },
+      { "type": "paragraph", "text": "How long will the asset remain in service?" },
+      { "type": "paragraph", "text": "Which assumptions are likely to change?" },
+      { "type": "paragraph", "text": "And where would flexibility genuinely create commercial value?" },
+      { "type": "paragraph", "text": "For one vessel, the answer may be methanol." },
+      { "type": "paragraph", "text": "For another, hybrid." },
+      { "type": "paragraph", "text": "For another, conventional propulsion with a credible future conversion pathway may still be the strongest business decision." },
+      { "type": "paragraph", "text": "Ammonia and hydrogen may become increasingly compelling as supply, infrastructure, regulation and operational experience develop." },
+      { "type": "paragraph", "text": "There is no prize for choosing the technology that sounds most futuristic.", "emphasis": ["There is no prize for choosing the technology that sounds most futuristic."] },
+      { "type": "paragraph", "text": "There is enormous value in delivering a vessel that remains safe, productive and commercially viable twenty years after the launch ceremony.", "emphasis": ["There is enormous value in delivering a vessel that remains safe, productive and commercially viable twenty years after the launch ceremony."] },
+      { "type": "paragraph", "text": "Design for the operation. Engineer for uncertainty.", "emphasis": ["Design for the operation. Engineer for uncertainty."] }
+    ]
+  },
+  {
+    "title": "The Bottom Line",
+    "blocks": [
+      { "type": "paragraph", "text": "The propulsion transition is happening." },
+      { "type": "paragraph", "text": "But there is no single starting gun and no single finish line." },
+      { "type": "paragraph", "text": "Methanol has meaningful commercial momentum." },
+      { "type": "paragraph", "text": "Ammonia offers significant long-term potential with greater safety and infrastructure demands." },
+      { "type": "paragraph", "text": "Hydrogen could be powerful in the right operating profile." },
+      { "type": "paragraph", "text": "Hybrid systems already provide practical flexibility for appropriate vessels." },
+      { "type": "paragraph", "text": "For owners, the biggest decision is not simply which fuel to select." },
+      { "type": "paragraph", "text": "It is:" },
+      { "type": "paragraph", "text": "How much change can the next vessel absorb without becoming obsolete, over-engineered or economically compromised?", "emphasis": ["How much change can the next vessel absorb without becoming obsolete, over-engineered or economically compromised?"] },
+      { "type": "paragraph", "text": "That question belongs at the very beginning of the design process.", "emphasis": ["That question belongs at the very beginning of the design process."] }
+    ]
+  }
+]

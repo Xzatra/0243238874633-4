@@ -1,0 +1,623 @@
+[
+  {
+    "title": "In Brief",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Canada’s Ocean Supercluster has announced a C$51 million project to adapt and commercialize Bluegreen’s Marine Donut for Pacific conditions in British Columbia."
+      },
+      {
+        "type": "paragraph",
+        "text": "The distinction matters: this is a C$51 million total project, not a C$51 million government grant. Canada’s Ocean Supercluster is contributing C$14.5 million, with the balance coming from project partners. The project is the largest announced by the Supercluster to date.",
+        "emphasis": [
+          "C$51 million total project, not a C$51 million government grant"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The Marine Donut is a floating closed containment system developed in Norway. Bluegreen says the technology has already completed two full production cycles with SalMar and produced close to 2,000 tonnes of salmon."
+      },
+      {
+        "type": "paragraph",
+        "text": "But the important question is not whether one unusual looking structure works."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is whether floating closed containment can become a repeatable, scalable operating model.",
+        "emphasis": [
+          "repeatable, scalable operating model"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Because if it can, the infrastructure required to farm fish at sea begins to change dramatically."
+      }
+    ]
+  },
+  {
+    "title": "Why This Matters Now",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Closed containment aquaculture has existed as an idea for years."
+      },
+      {
+        "type": "paragraph",
+        "text": "What is changing is the level of money, regulation and industrial capacity now moving behind it."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Canadian project will establish manufacturing capability in Campbell River, adapt six technologies for Pacific conditions and begin building a North American supply base rather than simply importing finished systems from Norway."
+      },
+      {
+        "type": "paragraph",
+        "text": "That makes this more than another pilot."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is an attempt to move from:"
+      },
+      {
+        "type": "paragraph",
+        "text": "technology demonstration"
+      },
+      {
+        "type": "paragraph",
+        "text": "to"
+      },
+      {
+        "type": "paragraph",
+        "text": "industrialized production infrastructure."
+      },
+      {
+        "type": "paragraph",
+        "text": "And that transition is much harder."
+      },
+      {
+        "type": "paragraph",
+        "text": "A prototype has to work."
+      },
+      {
+        "type": "paragraph",
+        "text": "A commercial system has to work repeatedly, economically and predictably in the hands of operators.",
+        "emphasis": [
+          "A commercial system has to work repeatedly, economically and predictably"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "What Has Actually Been Proven?",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "This is where the story becomes interesting."
+      },
+      {
+        "type": "paragraph",
+        "text": "The first Marine Donut has already gone through full scale production testing with Norwegian salmon producer SalMar."
+      },
+      {
+        "type": "paragraph",
+        "text": "According to Bluegreen and project reporting, two production cycles have produced close to 2,000 tonnes of fish in total. The second full scale cycle concluded with nearly 1,000 tonnes of salmon harvested in approximately 12 hours."
+      },
+      {
+        "type": "paragraph",
+        "text": "More importantly, there is now operational data."
+      },
+      {
+        "type": "paragraph",
+        "text": "SalMar’s final monitoring report for the second production cycle tracked oxygen, temperature, salinity, pH, turbidity, CO₂ and other water quality parameters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bluegreen’s summary of that report states that average oxygen saturation was 91.5%, growth remained consistent with SalMar’s models and the economic feed conversion ratio was 1.20."
+      },
+      {
+        "type": "paragraph",
+        "text": "The testing also exposed areas requiring improvement."
+      },
+      {
+        "type": "paragraph",
+        "text": "The final report identified challenges with dead fish transport and removal, and Bluegreen has publicly acknowledged structural issues discovered in the first generation design related to long term loading, temperature effects and thermoplastic stiffness."
+      },
+      {
+        "type": "paragraph",
+        "text": "Those findings informed the redesigned Marine Donut 2.0."
+      },
+      {
+        "type": "paragraph",
+        "text": "That may be one of the most important parts of the story."
+      },
+      {
+        "type": "paragraph",
+        "text": "Real innovation is not a perfect pilot.",
+        "emphasis": [
+          "Real innovation is not a perfect pilot."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It is a system that produces data, exposes weaknesses, gets redesigned and becomes more reliable."
+      },
+      {
+        "type": "image",
+        "visual": "aquaculture-salmon",
+        "align": "center",
+        "caption": "Salmon and underwater monitoring equipment. Biological performance and water quality are central to the closed containment discussion."
+      }
+    ]
+  },
+  {
+    "title": "Closed Containment Changes the Engineering Problem",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "An open net pen relies heavily on the surrounding marine environment."
+      },
+      {
+        "type": "paragraph",
+        "text": "A closed or semi closed production environment moves more responsibility inside the system."
+      },
+      {
+        "type": "image",
+        "visual": "aquaculture-water",
+        "align": "left",
+        "caption": "Oxygen, pumping and water treatment must operate as an integrated production system."
+      },
+      {
+        "type": "paragraph",
+        "text": "Water movement must be managed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oxygen must be monitored and controlled."
+      },
+      {
+        "type": "paragraph",
+        "text": "Waste has to go somewhere."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pumping matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Power matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Backup systems matter."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sensors matter."
+      },
+      {
+        "type": "paragraph",
+        "text": "Automation matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fish welfare increasingly depends on the performance of the infrastructure surrounding the fish."
+      },
+      {
+        "type": "paragraph",
+        "text": "Research into emerging salmon production systems has found that closed and semi closed systems can reduce some challenges associated with conventional production, while introducing new issues around water quality, energy consumption, fish welfare and system operation."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is the shift the industry should be paying attention to. Aquaculture starts looking less like a cage and more like a complete marine system.",
+        "emphasis": [
+          "Aquaculture starts looking less like a cage and more like a complete marine system."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "What Closed Containment Is Trying to Solve",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The attraction is straightforward."
+      },
+      {
+        "type": "paragraph",
+        "text": "A physical barrier between farmed fish and the surrounding environment can create greater control over several persistent aquaculture challenges."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Marine Donut draws intake water from deeper below the surface, where exposure to sea lice can be reduced. The system is also designed around escape prevention and collection of sludge and feed waste."
+      },
+      {
+        "type": "paragraph",
+        "text": "According to Bluegreen’s published results from its first generation system, no escapes were recorded and the fish did not require delousing during the test program. Those are company reported results and should be viewed in that context, but they demonstrate why the technology is attracting interest."
+      },
+      {
+        "type": "paragraph",
+        "text": "The commercial proposition is powerful:"
+      },
+      {
+        "type": "paragraph",
+        "text": "More environmental control."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lower biological exposure."
+      },
+      {
+        "type": "paragraph",
+        "text": "Better waste management."
+      },
+      {
+        "type": "paragraph",
+        "text": "Potentially more predictable production."
+      },
+      {
+        "type": "paragraph",
+        "text": "But greater control comes with greater responsibility.",
+        "emphasis": [
+          "But greater control comes with greater responsibility."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Control Has a Cost",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Closing the production environment does not eliminate risk."
+      },
+      {
+        "type": "paragraph",
+        "text": "It changes where the risk sits."
+      },
+      {
+        "type": "image",
+        "visual": "aquaculture-monitoring",
+        "align": "right",
+        "caption": "Daily monitoring and trained operators are as important as the infrastructure around the fish."
+      },
+      {
+        "type": "paragraph",
+        "text": "Instead of relying as heavily on natural water movement, operators may become more dependent on engineered systems."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pumps."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oxygen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Power."
+      },
+      {
+        "type": "paragraph",
+        "text": "Filtration."
+      },
+      {
+        "type": "paragraph",
+        "text": "Monitoring."
+      },
+      {
+        "type": "paragraph",
+        "text": "Control systems."
+      },
+      {
+        "type": "paragraph",
+        "text": "Emergency redundancy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Maintenance."
+      },
+      {
+        "type": "paragraph",
+        "text": "A failure in one part of an integrated system can quickly become an operational problem somewhere else."
+      },
+      {
+        "type": "paragraph",
+        "text": "That means closed containment should not be evaluated simply by asking:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Does the structure work?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The better question is: Can the entire operation remain reliable at commercial scale? That includes biology, engineering, energy, serviceability, labour, maintenance and economics.",
+        "emphasis": [
+          "Can the entire operation remain reliable at commercial scale?"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "British Columbia Makes This More Than a Technology Story",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "There is another reason this C$51 million project matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "British Columbia is becoming one of the most important real world tests of closed containment aquaculture policy."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Government of Canada’s current policy calls for open net pen salmon aquaculture in B.C. coastal waters to end by June 30, 2029. Since July 2024, new salmon aquaculture licences in coastal B.C. are to be considered only for marine or land based closed containment systems."
+      },
+      {
+        "type": "paragraph",
+        "text": "The government has also acknowledged that closed containment systems are likely to require greater investment and has proposed longer licence periods for successful closed containment applicants."
+      },
+      {
+        "type": "paragraph",
+        "text": "That creates a very unusual market."
+      },
+      {
+        "type": "paragraph",
+        "text": "Technology development is not occurring in isolation."
+      },
+      {
+        "type": "paragraph",
+        "text": "Regulation, investment and industry economics are converging at the same time."
+      },
+      {
+        "type": "paragraph",
+        "text": "Whether that ultimately produces a scalable model remains to be proven."
+      },
+      {
+        "type": "paragraph",
+        "text": "But B.C. is about to generate some extremely valuable answers."
+      }
+    ]
+  },
+  {
+    "title": "The Bigger Opportunity May Be the Ecosystem Around the Farm",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "One of the most interesting parts of the Marine Donut announcement has little to do with its shape."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bluegreen intends to establish manufacturing capacity in Campbell River rather than manufacture every system in Norway and ship it across the Atlantic."
+      },
+      {
+        "type": "paragraph",
+        "text": "The project also includes workforce development."
+      },
+      {
+        "type": "paragraph",
+        "text": "Working with North Island College, the initiative plans to train up to 140 students in thermoplastic manufacturing, including recruitment from local First Nations, as well as training operators specifically for Marine Donut systems."
+      },
+      {
+        "type": "paragraph",
+        "text": "That signals something bigger."
+      },
+      {
+        "type": "paragraph",
+        "text": "If closed containment grows, the opportunity is not limited to the company producing the containment structure."
+      },
+      {
+        "type": "paragraph",
+        "text": "It creates demand across an entire marine supply chain:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "oxygen systems",
+          "pumps",
+          "piping",
+          "filtration",
+          "electrical systems",
+          "generators",
+          "sensors",
+          "automation",
+          "cameras",
+          "feed systems",
+          "sludge handling",
+          "mooring",
+          "service vessels",
+          "maintenance",
+          "asset management",
+          "commissioning",
+          "trained operators"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "That is how a new production model becomes an industry."
+      }
+    ]
+  },
+  {
+    "title": "The Global Ocean View",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "The Future Farm Will Be a Systems Integration Project"
+      },
+      {
+        "type": "paragraph",
+        "text": "The most important development here may not be the Marine Donut itself."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is the direction of travel."
+      },
+      {
+        "type": "paragraph",
+        "text": "As aquaculture becomes more controlled, more monitored and more engineered, individual pieces of equipment matter less than how well the entire operation works together."
+      },
+      {
+        "type": "paragraph",
+        "text": "The pen cannot be designed independently of oxygen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oxygen cannot be separated from biomass and water quality."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pumping cannot be separated from power."
+      },
+      {
+        "type": "paragraph",
+        "text": "Power cannot be separated from redundancy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Waste handling cannot be separated from environmental performance."
+      },
+      {
+        "type": "paragraph",
+        "text": "And none of it can be separated from the people who have to operate and maintain the farm every day."
+      },
+      {
+        "type": "paragraph",
+        "text": "That changes what good aquaculture engineering looks like."
+      },
+      {
+        "type": "paragraph",
+        "text": "The objective is not to assemble the most advanced components."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is to build an operation where every component performs as part of one system. More control means more engineering. And more engineering means integration, redundancy and lifecycle support become more important, not less.",
+        "emphasis": [
+          "It is to build an operation where every component performs as part of one system.",
+          "More control means more engineering."
+        ]
+      },
+      {
+        "type": "image",
+        "visual": "aquaculture-maintenance",
+        "align": "center",
+        "caption": "Integration, serviceability and lifecycle support shape the reliability of the entire operation."
+      }
+    ]
+  },
+  {
+    "title": "What We’re Watching",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The next phase will tell the industry far more than the announcement itself."
+      },
+      {
+        "type": "paragraph",
+        "text": "We will be watching:"
+      },
+      {
+        "type": "subheading",
+        "text": "Pacific adaptation"
+      },
+      {
+        "type": "paragraph",
+        "text": "How does a Norwegian system perform when redesigned for B.C.’s sites, environmental loads and operating conditions?"
+      },
+      {
+        "type": "subheading",
+        "text": "Industrialization"
+      },
+      {
+        "type": "paragraph",
+        "text": "Can Marine Donut 2.0 be manufactured repeatedly, efficiently and consistently?"
+      },
+      {
+        "type": "subheading",
+        "text": "Production economics"
+      },
+      {
+        "type": "paragraph",
+        "text": "Can improved biological control offset additional infrastructure, energy and maintenance requirements?"
+      },
+      {
+        "type": "subheading",
+        "text": "Operational reliability"
+      },
+      {
+        "type": "paragraph",
+        "text": "How much redundancy and technical support will commercial scale farms require?"
+      },
+      {
+        "type": "subheading",
+        "text": "Regulation"
+      },
+      {
+        "type": "paragraph",
+        "text": "How will Canada ultimately define and regulate marine closed containment as the 2029 transition approaches?"
+      },
+      {
+        "type": "subheading",
+        "text": "Scalability"
+      },
+      {
+        "type": "paragraph",
+        "text": "Can closed containment move from individual installations to a commercially repeatable production model?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Those answers will matter far beyond British Columbia."
+      }
+    ]
+  },
+  {
+    "title": "The Bottom Line",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The C$51 million Marine Donut project should not be judged simply as a bet on one piece of aquaculture technology."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is a test of something much larger."
+      },
+      {
+        "type": "paragraph",
+        "text": "Can the industry move more of the production environment under engineered control without making the economics or operation unmanageable?"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the answer is yes, aquaculture infrastructure changes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Farms become more integrated."
+      },
+      {
+        "type": "paragraph",
+        "text": "Engineering becomes more important."
+      },
+      {
+        "type": "paragraph",
+        "text": "Monitoring becomes more important."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oxygen, water, power and redundancy become core production systems."
+      },
+      {
+        "type": "paragraph",
+        "text": "And the companies capable of making those systems work together will become increasingly valuable."
+      },
+      {
+        "type": "paragraph",
+        "text": "The future of aquaculture may not simply be more contained."
+      },
+      {
+        "type": "paragraph",
+        "text": "It may be more engineered.",
+        "emphasis": [
+          "It may be more engineered."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,811 @@
+[
+  {
+    "title": "In Brief",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Good fish health starts with biology."
+      },
+      {
+        "type": "paragraph",
+        "text": "But it does not end there."
+      },
+      {
+        "type": "paragraph",
+        "text": "The equipment surrounding the fish influences the environment they experience every hour of every day."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oxygen systems affect respiration and appetite."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pumps affect water movement."
+      },
+      {
+        "type": "paragraph",
+        "text": "Feed systems affect nutrition and waste."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sensors influence what operators know."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pipes and handling equipment determine how fish are moved."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cameras can help identify health changes before they become obvious."
+      },
+      {
+        "type": "paragraph",
+        "text": "And poor system design can turn routine farm operations into welfare events."
+      },
+      {
+        "type": "paragraph",
+        "text": "Recent 2026 research is making that relationship increasingly measurable."
+      },
+      {
+        "type": "paragraph",
+        "text": "One study found that mechanical impacts on Atlantic salmon moving through pipe based treatment systems increased as water flow rates increased, demonstrating that seemingly small equipment settings can change the physical stress experienced by fish."
+      },
+      {
+        "type": "paragraph",
+        "text": "Another found that chronic low oxygen reduced both feed intake and growth even when salmon physiologically adapted to the conditions."
+      },
+      {
+        "type": "paragraph",
+        "text": "The lesson is bigger than either study."
+      },
+      {
+        "type": "subheading",
+        "text": "The equipment is not separate from fish health."
+      },
+      {
+        "type": "subheading",
+        "text": "It creates the environment fish have to live in."
+      }
+    ]
+  },
+  {
+    "title": "A Healthy Fish Still Depends on the System Around It",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Aquaculture understandably puts enormous focus on genetics, feed, veterinary care and disease prevention."
+      },
+      {
+        "type": "paragraph",
+        "text": "All of those things matter."
+      },
+      {
+        "type": "paragraph",
+        "text": "But consider what a fish actually experiences on a commercial farm."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Water moving across its gills.",
+          "Available oxygen.",
+          "Temperature.",
+          "Current.",
+          "Stocking density.",
+          "Feed delivery.",
+          "Pumping.",
+          "Crowding.",
+          "Transfers.",
+          "Treatment systems.",
+          "Pipes.",
+          "Valves.",
+          "Cameras.",
+          "Lighting.",
+          "Noise."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Every one of those can be influenced by equipment."
+      },
+      {
+        "type": "paragraph",
+        "text": "That means infrastructure decisions can eventually become biological outcomes."
+      },
+      {
+        "type": "paragraph",
+        "text": "A poorly positioned sensor may fail to identify deteriorating water conditions."
+      },
+      {
+        "type": "paragraph",
+        "text": "A poorly configured pump may create unnecessary stress."
+      },
+      {
+        "type": "paragraph",
+        "text": "An aggressive handling system can cause impacts."
+      },
+      {
+        "type": "paragraph",
+        "text": "Inadequate oxygen can suppress appetite and growth."
+      },
+      {
+        "type": "paragraph",
+        "text": "The equipment may be mechanical."
+      },
+      {
+        "type": "paragraph",
+        "text": "The consequence is biological.",
+        "emphasis": [
+          "The consequence is biological."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Oxygen Is a Health System",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Dissolved oxygen is one of the clearest examples."
+      },
+      {
+        "type": "paragraph",
+        "text": "A major 2026 review of hypoxia in Atlantic salmon aquaculture concluded that low oxygen can affect appetite, growth, stress response, immune function, disease resilience and mortality risk."
+      },
+      {
+        "type": "image",
+        "visual": "fish-water-quality",
+        "align": "left",
+        "caption": "Oxygen availability and reliable water quality monitoring shape the environment fish experience."
+      },
+      {
+        "type": "paragraph",
+        "text": "The same review identifies oxygenation, aeration, better monitoring, improved system design and predictive management as important tools for reducing those risks."
+      },
+      {
+        "type": "paragraph",
+        "text": "Another 2026 experiment exposed seawater Atlantic salmon to mild and moderately low oxygen conditions for approximately three months."
+      },
+      {
+        "type": "paragraph",
+        "text": "The fish adapted physiologically."
+      },
+      {
+        "type": "paragraph",
+        "text": "But they ate less and grew less.",
+        "emphasis": [
+          "ate less and grew less"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "That distinction is commercially important."
+      },
+      {
+        "type": "paragraph",
+        "text": "A farm does not need to experience a catastrophic mortality event for infrastructure to be affecting performance."
+      },
+      {
+        "type": "paragraph",
+        "text": "The fish can appear to be surviving."
+      },
+      {
+        "type": "paragraph",
+        "text": "The system can appear to be operating."
+      },
+      {
+        "type": "paragraph",
+        "text": "But growth may already be compromised."
+      }
+    ]
+  },
+  {
+    "title": "The Sensor Is Only Useful If You Can Trust It",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Modern farms increasingly depend on environmental monitoring."
+      },
+      {
+        "type": "paragraph",
+        "text": "But installing more sensors does not automatically create better information."
+      },
+      {
+        "type": "paragraph",
+        "text": "A 2026 study examining dissolved oxygen monitoring on Atlantic salmon farms found significant issues around data quality, sensor coverage and the operational usefulness of the information being collected."
+      },
+      {
+        "type": "paragraph",
+        "text": "Researchers noted that poor quality environmental data can lead to poor operating decisions, including unnecessary feeding, poorly timed handling or missed opportunities to protect fish welfare."
+      },
+      {
+        "type": "paragraph",
+        "text": "There is an important lesson here."
+      },
+      {
+        "type": "subheading",
+        "text": "The right equipment is not simply more equipment."
+      },
+      {
+        "type": "paragraph",
+        "text": "A farm with fourteen poorly maintained sensors may understand less than a farm with a smaller, properly designed monitoring system."
+      },
+      {
+        "type": "paragraph",
+        "text": "Placement matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Calibration matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Maintenance matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Data quality matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "And the information has to lead to an operational decision."
+      },
+      {
+        "type": "paragraph",
+        "text": "Otherwise, the farm has created another dashboard rather than another layer of protection."
+      }
+    ]
+  },
+  {
+    "title": "Handling Equipment Can Become a Welfare Issue",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Fish health does not only depend on the environment where fish live."
+      },
+      {
+        "type": "paragraph",
+        "text": "It also depends on what happens when they are moved."
+      },
+      {
+        "type": "paragraph",
+        "text": "Atlantic salmon may pass through pumps, pipes, valves, treatment systems, well boats and processing equipment multiple times during production."
+      },
+      {
+        "type": "image",
+        "visual": "fish-gentle-handling",
+        "align": "center",
+        "caption": "Flow, pressure and equipment configuration influence how fish experience handling and transfer."
+      },
+      {
+        "type": "paragraph",
+        "text": "Those moments can be some of the most physically demanding periods of the production cycle."
+      },
+      {
+        "type": "paragraph",
+        "text": "In research published in 2026, scientists used sensor tags to measure impacts experienced by Atlantic salmon passing through a pipe based delousing system."
+      },
+      {
+        "type": "paragraph",
+        "text": "They identified areas of the system where fish experienced mechanical impacts and found that increasing water flow rates could increase both the number and intensity of those impacts."
+      },
+      {
+        "type": "paragraph",
+        "text": "That makes an important point."
+      },
+      {
+        "type": "paragraph",
+        "text": "Two farms can own similar equipment."
+      },
+      {
+        "type": "paragraph",
+        "text": "One can operate it well."
+      },
+      {
+        "type": "paragraph",
+        "text": "The other can expose fish to unnecessary stress."
+      },
+      {
+        "type": "paragraph",
+        "text": "Equipment selection matters.",
+        "emphasis": [
+          "Equipment selection matters."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Equipment configuration matters.",
+        "emphasis": [
+          "Equipment configuration matters."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "How the equipment is operated matters too.",
+        "emphasis": [
+          "How the equipment is operated matters too."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Even Pressure Can Become a Fish Health Variable",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Another 2026 study examined something most people outside the industry would rarely associate with fish welfare:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pressure."
+      },
+      {
+        "type": "paragraph",
+        "text": "Researchers studying simulated well boat loading found that rapid decompression could induce gas bubble disease in Atlantic salmon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Signs included changes in behaviour and gas bubbles in blood, gills and fins, with mortality appearing under prolonged exposure in the experimental conditions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Again, this is not simply a biological problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is an engineering and operating problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pressure management."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pumping."
+      },
+      {
+        "type": "paragraph",
+        "text": "Transfer methods."
+      },
+      {
+        "type": "paragraph",
+        "text": "Equipment configuration."
+      },
+      {
+        "type": "paragraph",
+        "text": "Process duration."
+      },
+      {
+        "type": "paragraph",
+        "text": "All can become welfare variables."
+      },
+      {
+        "type": "paragraph",
+        "text": "The fish do not know they are travelling through a well designed piece of equipment."
+      },
+      {
+        "type": "paragraph",
+        "text": "They only experience what that equipment does to them."
+      }
+    ]
+  },
+  {
+    "title": "Better Monitoring Can Find Problems Earlier",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The same connection between technology and health can work in the opposite direction."
+      },
+      {
+        "type": "paragraph",
+        "text": "Good equipment can provide operators with information that was previously extremely difficult to capture."
+      },
+      {
+        "type": "image",
+        "visual": "fish-health-camera",
+        "align": "right",
+        "caption": "Underwater cameras can help operators observe behaviour and developing health changes without repeated handling."
+      },
+      {
+        "type": "paragraph",
+        "text": "In 2026, researchers demonstrated that camera based monitoring of Atlantic salmon respiration could be used as a non invasive indicator of gill health."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fish challenged with amoebic gill disease showed consistent increases in respiratory frequency, suggesting cameras may eventually help identify developing gill health problems without repeatedly handling fish."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is where modern aquaculture becomes especially interesting."
+      },
+      {
+        "type": "paragraph",
+        "text": "The camera is no longer just a camera."
+      },
+      {
+        "type": "paragraph",
+        "text": "The oxygen sensor is no longer just a sensor."
+      },
+      {
+        "type": "paragraph",
+        "text": "The feeding system is no longer simply a feed delivery mechanism."
+      },
+      {
+        "type": "paragraph",
+        "text": "Once these systems begin working together, the farm gains another level of visibility."
+      },
+      {
+        "type": "paragraph",
+        "text": "And potentially another level of control."
+      }
+    ]
+  },
+  {
+    "title": "Better Equipment Does Not Automatically Mean Better Welfare",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "There is an important warning here."
+      },
+      {
+        "type": "paragraph",
+        "text": "Technology alone does not solve fish health problems."
+      },
+      {
+        "type": "paragraph",
+        "text": "A 2026 study comparing Atlantic salmon raised to harvest size in a semi closed prototype cage and conventional conditions found lower mortality in the semi closed system."
+      },
+      {
+        "type": "paragraph",
+        "text": "But some welfare scores were worse."
+      },
+      {
+        "type": "paragraph",
+        "text": "The researchers linked this partly to rougher sampling methods used in the semi closed cage."
+      },
+      {
+        "type": "paragraph",
+        "text": "That finding is valuable because it prevents an overly simple conclusion."
+      },
+      {
+        "type": "paragraph",
+        "text": "A more advanced production system does not automatically produce better welfare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Every process around that system still matters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Handling."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sampling."
+      },
+      {
+        "type": "paragraph",
+        "text": "Maintenance."
+      },
+      {
+        "type": "paragraph",
+        "text": "Training."
+      },
+      {
+        "type": "paragraph",
+        "text": "Monitoring."
+      },
+      {
+        "type": "paragraph",
+        "text": "Operating procedures."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fish welfare is produced by the whole operation, not one piece of technology.",
+        "emphasis": [
+          "whole operation"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Right Equipment Is Not Necessarily the Most Expensive Equipment",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "This distinction matters commercially."
+      },
+      {
+        "type": "paragraph",
+        "text": "Good engineering is not about installing every available technology."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is about choosing the equipment the operation actually needs."
+      },
+      {
+        "type": "paragraph",
+        "text": "That means understanding:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "What species and biomass will the system support?",
+          "What oxygen demand should be expected?",
+          "How will water move?",
+          "How will fish be transferred?",
+          "What operating pressures will they experience?",
+          "How will feed be delivered?",
+          "Where should sensors be located?",
+          "What happens if a critical system fails?",
+          "How quickly can equipment be serviced?",
+          "What redundancy is required?",
+          "What will the operator actually be able to maintain?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The most technically advanced equipment in the world is of little value if it is poorly integrated, difficult to service or unsuitable for the operating environment."
+      },
+      {
+        "type": "subheading",
+        "text": "Right sized. Right specified. Properly integrated."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is more important than simply buying more technology."
+      }
+    ]
+  },
+  {
+    "title": "The Global Ocean View",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "Fish Experience the System, Not the Specification Sheet."
+      },
+      {
+        "type": "paragraph",
+        "text": "There is a tendency to separate aquaculture into biology on one side and engineering on the other."
+      },
+      {
+        "type": "paragraph",
+        "text": "In reality, the fish experience both at the same time."
+      },
+      {
+        "type": "paragraph",
+        "text": "They experience the oxygen system as oxygen availability."
+      },
+      {
+        "type": "paragraph",
+        "text": "They experience the pump as water movement."
+      },
+      {
+        "type": "paragraph",
+        "text": "They experience the pipe as acceleration and impact."
+      },
+      {
+        "type": "paragraph",
+        "text": "They experience the feeding system as access to nutrition."
+      },
+      {
+        "type": "paragraph",
+        "text": "They experience the monitoring system through the decisions the operator makes because of it."
+      },
+      {
+        "type": "paragraph",
+        "text": "And they experience equipment failure immediately."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is why we believe fish welfare has to be considered at the engineering stage."
+      },
+      {
+        "type": "paragraph",
+        "text": "Not after the farm is built."
+      },
+      {
+        "type": "paragraph",
+        "text": "Not once mortality increases."
+      },
+      {
+        "type": "paragraph",
+        "text": "Not when a system begins underperforming."
+      },
+      {
+        "type": "paragraph",
+        "text": "From the beginning."
+      },
+      {
+        "type": "paragraph",
+        "text": "What environment are we creating for the fish?",
+        "emphasis": [
+          "What environment are we creating for the fish?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Then:"
+      },
+      {
+        "type": "paragraph",
+        "text": "What equipment, engineering and redundancy are required to maintain it?",
+        "emphasis": [
+          "What equipment, engineering and redundancy are required to maintain it?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "That is the better design question."
+      }
+    ]
+  },
+  {
+    "title": "Equipment Should Work as a System",
+    "blocks": [
+      {
+        "type": "image",
+        "visual": "fish-integrated-monitoring",
+        "align": "center",
+        "caption": "Connected monitoring brings oxygen, temperature and biomass information into the same operational view."
+      },
+      {
+        "type": "paragraph",
+        "text": "A modern aquaculture operation may contain:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Oxygen generation.",
+          "Aeration.",
+          "Pumps.",
+          "Feed systems.",
+          "Cameras.",
+          "Environmental sensors.",
+          "Power generation.",
+          "Backup power.",
+          "Piping.",
+          "Filtration.",
+          "Treatment equipment.",
+          "Handling systems.",
+          "Moorings.",
+          "Control systems."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Individually, each may perform perfectly."
+      },
+      {
+        "type": "paragraph",
+        "text": "But the farm does not operate individually."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the oxygen system depends on power, power requires redundancy."
+      },
+      {
+        "type": "paragraph",
+        "text": "If oxygen data depends on sensors, those sensors need proper positioning and maintenance."
+      },
+      {
+        "type": "paragraph",
+        "text": "If feeding decisions depend on oxygen conditions, the information has to move between systems."
+      },
+      {
+        "type": "paragraph",
+        "text": "If fish handling increases oxygen demand, operations need to understand the conditions before treatment begins."
+      },
+      {
+        "type": "paragraph",
+        "text": "The objective is not a farm filled with good equipment."
+      },
+      {
+        "type": "subheading",
+        "text": "It is a farm where the equipment works together."
+      }
+    ]
+  },
+  {
+    "title": "What We’re Watching",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "Non invasive Fish Health Monitoring"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cameras and computer vision could increasingly identify respiratory, behavioural and welfare changes without repeated handling."
+      },
+      {
+        "type": "subheading",
+        "text": "Smarter Handling Systems"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sensor fish and impact monitoring may allow operators and equipment manufacturers to identify stress points inside pumping and treatment systems."
+      },
+      {
+        "type": "subheading",
+        "text": "Oxygen + Feeding"
+      },
+      {
+        "type": "paragraph",
+        "text": "As oxygen modelling improves, feeding strategies may increasingly respond to actual environmental capacity rather than temperature and biomass alone."
+      },
+      {
+        "type": "subheading",
+        "text": "Predictive Welfare"
+      },
+      {
+        "type": "paragraph",
+        "text": "Environmental, behavioural and equipment data could eventually identify deteriorating conditions before visible welfare problems develop."
+      },
+      {
+        "type": "subheading",
+        "text": "Equipment Validation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Expect greater pressure on technology suppliers to demonstrate not simply that equipment functions, but how it affects the fish moving through or living around it."
+      },
+      {
+        "type": "subheading",
+        "text": "Integration"
+      },
+      {
+        "type": "paragraph",
+        "text": "The biggest opportunity remains connecting biological information to the infrastructure capable of responding to it."
+      }
+    ]
+  },
+  {
+    "title": "The Bottom Line",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Healthy fish require more than good genetics and good feed."
+      },
+      {
+        "type": "paragraph",
+        "text": "They require the right environment."
+      },
+      {
+        "type": "paragraph",
+        "text": "And increasingly, that environment is created and controlled by engineering."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Oxygen.",
+          "Water.",
+          "Power.",
+          "Feeding.",
+          "Monitoring.",
+          "Handling.",
+          "Pumping.",
+          "Redundancy.",
+          "Maintenance."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Every equipment decision has the potential to become an operational decision."
+      },
+      {
+        "type": "paragraph",
+        "text": "And some operational decisions eventually become fish health outcomes."
+      },
+      {
+        "type": "paragraph",
+        "text": "The best aquaculture infrastructure should therefore do more than function."
+      },
+      {
+        "type": "paragraph",
+        "text": "It should help create the conditions for fish to perform.",
+        "emphasis": [
+          "It should help create the conditions for fish to perform."
+        ]
+      }
+    ]
+  }
+]

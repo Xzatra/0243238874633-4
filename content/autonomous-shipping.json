@@ -1,0 +1,673 @@
+[
+  {
+    "title": "The Short Version",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "In May 2026, the International Maritime Organization adopted the first global International Code of Safety for Maritime Autonomous Surface Ships, known as the MASS Code."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Code came into effect on 1 July 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "For the first time, remotely controlled and autonomous commercial vessels now have a dedicated international safety framework addressing how these ships should be designed, operated and certified."
+      },
+      {
+        "type": "paragraph",
+        "text": "But there is an important distinction."
+      },
+      {
+        "type": "paragraph",
+        "text": "The current MASS Code is non mandatory.",
+        "emphasis": [
+          "The current MASS Code is non mandatory."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "This is not the moment when autonomous ships suddenly replace conventional fleets."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is the moment when autonomy moves from largely experimental territory into a much clearer international regulatory framework."
+      },
+      {
+        "type": "paragraph",
+        "text": "And that matters."
+      }
+    ]
+  },
+  {
+    "title": "What Happened",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The IMO's Maritime Safety Committee adopted the new MASS Code during its 111th session in London in May 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "MASS stands for Maritime Autonomous Surface Ship."
+      },
+      {
+        "type": "paragraph",
+        "text": "The IMO defines a MASS as a vessel that, to some degree, can operate independently of human interaction. That can include remotely operated vessels as well as ships where autonomous technologies perform functions normally carried out by crew onboard."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Code creates a goal based framework intended to ensure that remotely controlled and autonomous ships achieve safety, security and environmental protection standards comparable to conventional ships."
+      },
+      {
+        "type": "paragraph",
+        "text": "It covers areas including:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "vessel approval and certification",
+          "risk assessment",
+          "operational context",
+          "system design",
+          "software principles",
+          "safe operations",
+          "navigation",
+          "connectivity",
+          "remote operations",
+          "machinery and electrical systems",
+          "fire protection",
+          "cybersecurity and maritime security",
+          "manning, training and watchkeeping",
+          "search and rescue",
+          "anchoring, towing and mooring"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The new framework supplements existing maritime regulation rather than replacing it."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autonomous vessels must still comply with SOLAS and other applicable IMO requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "The initial Code applies primarily to cargo ships covered by SOLAS Chapter I, generally vessels over 500 gross tonnage operating internationally. Governments are also encouraged to apply the principles, where practical, to smaller autonomous vessels."
+      }
+    ]
+  },
+  {
+    "title": "Why It Matters",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "Regulation is beginning to catch up with technology."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autonomous marine technology has been developing for years."
+      },
+      {
+        "type": "paragraph",
+        "text": "Remote control systems, computer vision, advanced sensors, automated navigation, machine learning and shore based operating centres have all moved forward faster than the international regulatory framework surrounding them."
+      },
+      {
+        "type": "paragraph",
+        "text": "That creates a problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "A vessel can technically be capable of doing something long before regulators, insurers, classification societies, operators and port authorities have a common framework for deciding how that capability should be approved and managed."
+      },
+      {
+        "type": "paragraph",
+        "text": "The MASS Code begins closing that gap.",
+        "emphasis": [
+          "The MASS Code begins closing that gap."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For shipowners and vessel designers, this is significant because autonomous functionality can increasingly be considered within a more defined regulatory environment."
+      },
+      {
+        "type": "paragraph",
+        "text": "That does not make implementation simple."
+      },
+      {
+        "type": "paragraph",
+        "text": "But it makes the conversation more practical."
+      },
+      {
+        "type": "image",
+        "visual": "remote-operations",
+        "caption": "Remote operations and shore based control are becoming an increasingly important part of the autonomous vessel conversation."
+      }
+    ]
+  },
+  {
+    "title": "Autonomous Does Not Necessarily Mean Crewless",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "This distinction is important."
+      },
+      {
+        "type": "paragraph",
+        "text": "The conversation around autonomous shipping often jumps immediately to completely unmanned ships crossing oceans."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is only one end of a much larger spectrum."
+      },
+      {
+        "type": "paragraph",
+        "text": "A vessel may use autonomous or remotely operated technology for specific functions while still carrying crew."
+      },
+      {
+        "type": "paragraph",
+        "text": "Examples could include greater automation around:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "navigation",
+          "collision avoidance",
+          "route planning",
+          "machinery monitoring",
+          "engine room functions",
+          "docking assistance",
+          "situational awareness",
+          "remote diagnostics",
+          "equipment operation"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The IMO itself makes clear that simply adding advanced automation does not automatically make a vessel a MASS."
+      },
+      {
+        "type": "paragraph",
+        "text": "The important question is which functions traditionally performed by people are now being performed remotely or autonomously."
+      },
+      {
+        "type": "paragraph",
+        "text": "That makes the subject relevant far beyond the companies currently developing fully crewless vessels."
+      }
+    ]
+  },
+  {
+    "title": "What Operators Should Know",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "1. Vessel design decisions may start changing long before fully autonomous fleets arrive."
+      },
+      {
+        "type": "paragraph",
+        "text": "The most important impact of autonomy may not initially be removing people from vessels."
+      },
+      {
+        "type": "paragraph",
+        "text": "It may be changing the architecture of the vessel itself."
+      },
+      {
+        "type": "paragraph",
+        "text": "As more functions become automated or remotely supported, designers may need to think differently about:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "sensor placement",
+          "redundancy",
+          "communications",
+          "electrical architecture",
+          "cybersecurity",
+          "bridge systems",
+          "control systems",
+          "remote access",
+          "system failure modes",
+          "human intervention",
+          "onboard versus shore based responsibility"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These are not simply software decisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "They are vessel design decisions.",
+        "emphasis": [
+          "They are vessel design decisions."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "And the earlier they are considered in a project, the easier they are to integrate properly."
+      },
+      {
+        "type": "subheading",
+        "text": "2. Connectivity is becoming part of vessel infrastructure."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autonomous and remotely operated systems depend heavily on reliable communication."
+      },
+      {
+        "type": "paragraph",
+        "text": "That means connectivity is increasingly moving from an operational convenience to part of the safety architecture of the vessel.",
+        "emphasis": [
+          "part of the safety architecture of the vessel"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The MASS Code specifically addresses connectivity and remote operations."
+      },
+      {
+        "type": "image",
+        "visual": "vessel-connectivity",
+        "caption": "As vessel functions become more connected, communications infrastructure becomes part of operational resilience and safety."
+      },
+      {
+        "type": "paragraph",
+        "text": "For designers and operators, that raises practical questions."
+      },
+      {
+        "type": "paragraph",
+        "text": "What happens when communication is lost?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Which functions continue autonomously?"
+      },
+      {
+        "type": "paragraph",
+        "text": "When does control return to someone onboard?"
+      },
+      {
+        "type": "paragraph",
+        "text": "What redundancy is required?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Where is the remote operator located?"
+      },
+      {
+        "type": "paragraph",
+        "text": "How are commands authenticated?"
+      },
+      {
+        "type": "paragraph",
+        "text": "What happens when multiple systems disagree?"
+      },
+      {
+        "type": "paragraph",
+        "text": "These questions will increasingly sit alongside traditional discussions about engines, propulsion, stability and electrical systems."
+      },
+      {
+        "type": "subheading",
+        "text": "3. The human element is not disappearing."
+      },
+      {
+        "type": "paragraph",
+        "text": "One of the biggest misconceptions around autonomous shipping is that autonomy removes people from the equation."
+      },
+      {
+        "type": "paragraph",
+        "text": "In reality, it often changes where the person sits and what they are responsible for."
+      },
+      {
+        "type": "paragraph",
+        "text": "Some functions may move from the bridge to a remote operations centre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Others may be handled automatically while people supervise exceptions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Crew requirements may change."
+      },
+      {
+        "type": "paragraph",
+        "text": "Training requirements may change."
+      },
+      {
+        "type": "paragraph",
+        "text": "Maintenance requirements may change."
+      },
+      {
+        "type": "paragraph",
+        "text": "The relationship between onboard teams and shore based technical teams may change."
+      },
+      {
+        "type": "paragraph",
+        "text": "The IMO has deliberately kept accountability and the human element central to the emerging framework."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autonomy does not remove responsibility.",
+        "emphasis": [
+          "Autonomy does not remove responsibility."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It redistributes it."
+      },
+      {
+        "type": "subheading",
+        "text": "4. Cybersecurity becomes operational safety."
+      },
+      {
+        "type": "paragraph",
+        "text": "The more vessel functions depend on connected software, sensors and remote control, the less useful it becomes to think about cybersecurity as a separate IT issue."
+      },
+      {
+        "type": "paragraph",
+        "text": "A compromised office computer is an IT problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "A compromised vessel control system can become an operational and safety problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "Future marine engineering will increasingly require physical systems and digital systems to be considered together."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is particularly important when navigation, propulsion, machinery or critical vessel functions become remotely accessible."
+      },
+      {
+        "type": "subheading",
+        "text": "5. Operators should avoid designing around technology simply because it exists."
+      },
+      {
+        "type": "paragraph",
+        "text": "The availability of autonomous technology does not automatically create a business case for using it."
+      },
+      {
+        "type": "paragraph",
+        "text": "The better question is:"
+      },
+      {
+        "type": "paragraph",
+        "text": "What operational problem are we trying to solve?",
+        "emphasis": [
+          "What operational problem are we trying to solve?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Perhaps the objective is improving safety."
+      },
+      {
+        "type": "paragraph",
+        "text": "Perhaps it is reducing crew exposure in hazardous environments."
+      },
+      {
+        "type": "paragraph",
+        "text": "Perhaps it is improving route efficiency."
+      },
+      {
+        "type": "paragraph",
+        "text": "Perhaps it is enabling remote monitoring."
+      },
+      {
+        "type": "paragraph",
+        "text": "Perhaps it is addressing workforce constraints."
+      },
+      {
+        "type": "paragraph",
+        "text": "Perhaps it is improving reliability or reducing operating costs."
+      },
+      {
+        "type": "paragraph",
+        "text": "The technology should follow the operational requirement.",
+        "emphasis": [
+          "The technology should follow the operational requirement."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Not the other way around."
+      }
+    ]
+  },
+  {
+    "title": "What Happens Next",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The current MASS Code is deliberately non mandatory."
+      },
+      {
+        "type": "paragraph",
+        "text": "The IMO is using this stage to allow governments and the industry to build experience before a mandatory framework is finalized."
+      },
+      {
+        "type": "paragraph",
+        "text": "The current roadmap includes an experience building phase, followed by work on a mandatory MASS Code beginning in 2028."
+      },
+      {
+        "type": "paragraph",
+        "text": "The IMO currently expects the mandatory code to be adopted by 1 July 2030, with entry into force targeted for 1 January 2032."
+      },
+      {
+        "type": "paragraph",
+        "text": "That may sound distant."
+      },
+      {
+        "type": "paragraph",
+        "text": "In shipbuilding terms, it is not."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vessels designed today may still be operating decades from now."
+      },
+      {
+        "type": "paragraph",
+        "text": "Technology selected during an upcoming newbuild program could therefore remain onboard well into the period when autonomous shipping regulation becomes significantly more mature."
+      },
+      {
+        "type": "paragraph",
+        "text": "For operators planning long life assets, the discussion should begin before regulation becomes mandatory."
+      },
+      {
+        "type": "image",
+        "visual": "marine-design",
+        "caption": "Technology decisions are ultimately vessel design decisions. The earlier they are considered, the more effectively they can be integrated into the operation."
+      }
+    ]
+  },
+  {
+    "title": "The Global Ocean View",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "Autonomy should begin with the operation, not the technology."
+      },
+      {
+        "type": "paragraph",
+        "text": "There is a temptation whenever a new technology becomes possible to start with the technology itself."
+      },
+      {
+        "type": "paragraph",
+        "text": "We believe marine projects should start somewhere else."
+      },
+      {
+        "type": "paragraph",
+        "text": "What does the operation need the vessel to do?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Then:"
+      },
+      {
+        "type": "paragraph",
+        "text": "What technology improves that operation?"
+      },
+      {
+        "type": "paragraph",
+        "text": "What should remain human controlled?"
+      },
+      {
+        "type": "paragraph",
+        "text": "What can safely be automated?"
+      },
+      {
+        "type": "paragraph",
+        "text": "What redundancy is required?"
+      },
+      {
+        "type": "paragraph",
+        "text": "How will the vessel be maintained?"
+      },
+      {
+        "type": "paragraph",
+        "text": "What happens when a system fails?"
+      },
+      {
+        "type": "paragraph",
+        "text": "What does the operating environment demand?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Those questions should shape the vessel."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autonomy is ultimately another layer of systems integration."
+      },
+      {
+        "type": "paragraph",
+        "text": "Navigation, software, sensors, communications, electrical systems, mechanical systems and people all have to work together."
+      },
+      {
+        "type": "paragraph",
+        "text": "That makes early engineering more important, not less.",
+        "emphasis": [
+          "That makes early engineering more important, not less."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The future may contain vessels with significantly greater levels of autonomy."
+      },
+      {
+        "type": "image",
+        "visual": "hydrogen-vessel",
+        "align": "left",
+        "caption": "Vessels designed today carry technology choices that will still be onboard well into the period when autonomy regulation matures."
+      },
+      {
+        "type": "paragraph",
+        "text": "But successful vessels will still depend on an old principle:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Design the vessel around the operation.",
+        "emphasis": [
+          "Design the vessel around the operation."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Bottom Line",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The MASS Code does not mean autonomous shipping has suddenly arrived everywhere."
+      },
+      {
+        "type": "paragraph",
+        "text": "It does mean something important has changed."
+      },
+      {
+        "type": "paragraph",
+        "text": "The industry now has its first global safety framework specifically designed for remotely controlled and autonomous commercial ships."
+      },
+      {
+        "type": "paragraph",
+        "text": "Technology will continue to develop."
+      },
+      {
+        "type": "paragraph",
+        "text": "Regulation will continue to evolve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Different vessel classes and operating environments will adopt autonomy at different speeds."
+      },
+      {
+        "type": "paragraph",
+        "text": "For vessel owners, operators and designers, the opportunity now is not to chase autonomy for its own sake."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is to begin understanding where autonomy genuinely improves safety, performance and operations, and how those decisions should influence the next generation of vessels."
+      }
+    ]
+  },
+  {
+    "title": "Worth Watching",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Over the next several years, watch for:"
+      },
+      {
+        "type": "subheading",
+        "text": "The MASS experience building phase"
+      },
+      {
+        "type": "paragraph",
+        "text": "How governments and operators apply the non mandatory Code in practice."
+      },
+      {
+        "type": "subheading",
+        "text": "Classification requirements"
+      },
+      {
+        "type": "paragraph",
+        "text": "How class societies translate the framework into design and approval requirements."
+      },
+      {
+        "type": "subheading",
+        "text": "Remote operations centres"
+      },
+      {
+        "type": "paragraph",
+        "text": "How responsibility, staffing and control are structured ashore."
+      },
+      {
+        "type": "subheading",
+        "text": "Cybersecurity"
+      },
+      {
+        "type": "paragraph",
+        "text": "How connected vessel systems are protected as remote capability increases."
+      },
+      {
+        "type": "subheading",
+        "text": "Human roles"
+      },
+      {
+        "type": "paragraph",
+        "text": "How training, watchkeeping and vessel staffing evolve alongside automation."
+      },
+      {
+        "type": "subheading",
+        "text": "The mandatory MASS Code"
+      },
+      {
+        "type": "paragraph",
+        "text": "Development begins from 2028, with adoption currently targeted by 2030."
+      }
+    ]
+  }
+]

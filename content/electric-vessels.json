@@ -1,0 +1,588 @@
+[
+  {
+    "title": "In Brief",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "For short sea shipping, ferries, harbour craft and workboats, battery electric propulsion is no longer simply an experimental concept."
+      },
+      {
+        "type": "paragraph",
+        "text": "The International Chamber of Shipping reported in September 2026 that battery electric technology is already transforming short sea shipping, with electric ferries, tugboats and short haul cargo vessels operating worldwide."
+      },
+      {
+        "type": "paragraph",
+        "text": "A separate IMO supported study examined 67 ferries operating across 26 ports in Türkiye’s Sea of Marmara and found battery electric or hybrid propulsion technically feasible across every route assessed.",
+        "emphasis": [
+          "67 ferries operating across 26 ports"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "But the same study identified what may become one of the defining challenges of marine electrification:"
+      },
+      {
+        "type": "paragraph",
+        "text": "The vessel can be ready before the port is.",
+        "emphasis": [
+          "The vessel can be ready before the port is."
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "High voltage grid connections.",
+          "Charging infrastructure.",
+          "Available electrical capacity.",
+          "Charging windows.",
+          "Energy storage.",
+          "Power management."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The next stage of marine electrification may depend as much on what happens at the berth as what happens in the engine room."
+      }
+    ]
+  },
+  {
+    "title": "The Bottleneck Is Moving Ashore",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Battery technology is improving."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vessel integration is improving."
+      },
+      {
+        "type": "image",
+        "visual": "electric-shore-charging",
+        "align": "left",
+        "caption": "Charging capacity and the time available alongside have to match the vessel’s operating schedule."
+      },
+      {
+        "type": "paragraph",
+        "text": "Electric propulsion has already proven particularly well suited to operations with predictable routes, regular charging opportunities and relatively short voyages."
+      },
+      {
+        "type": "paragraph",
+        "text": "But building an electric vessel solves only half the problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "That vessel still needs energy."
+      },
+      {
+        "type": "paragraph",
+        "text": "And in commercial operations, it may need a very large amount of energy delivered during a relatively small window."
+      },
+      {
+        "type": "paragraph",
+        "text": "A ferry cannot simply remain tied to the berth for six hours because the electrical supply cannot charge it quickly enough."
+      },
+      {
+        "type": "paragraph",
+        "text": "A crew transfer vessel cannot miss its offshore operating window."
+      },
+      {
+        "type": "paragraph",
+        "text": "A harbour tug has to be available when the port needs it."
+      },
+      {
+        "type": "paragraph",
+        "text": "That makes charging capacity an operational requirement, not an accessory."
+      }
+    ]
+  },
+  {
+    "title": "A Real World Example Is Already Exposing the Problem",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "In 2026, UK operator Tidal Transit was commissioning e Ginny, an electric crew transfer vessel converted from diesel propulsion.",
+        "emphasis": [
+          "e Ginny"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The vessel carries more than 3 MWh of marine batteries.",
+        "emphasis": [
+          "3 MWh of marine batteries"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "But getting energy into those batteries created another challenge."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tidal Transit said existing shoreside grid infrastructure at its location did not have enough capacity to adequately support charging requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "The solution was unusual."
+      },
+      {
+        "type": "paragraph",
+        "text": "The company deployed a 450 kWh mobile battery energy storage system at the dock, capable of providing charging power of up to 240 kW.",
+        "emphasis": [
+          "450 kWh mobile battery energy storage system"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Essentially, a large battery was brought to shore to charge the much larger battery inside the vessel."
+      },
+      {
+        "type": "paragraph",
+        "text": "It sounds counterintuitive."
+      },
+      {
+        "type": "paragraph",
+        "text": "But it demonstrates the problem perfectly."
+      },
+      {
+        "type": "paragraph",
+        "text": "Electric vessel technology can move faster than electrical infrastructure.",
+        "emphasis": [
+          "Electric vessel technology can move faster than electrical infrastructure."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "This Is Why Electrification Is a Systems Problem",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Marine electrification is often discussed as though the diesel engine is simply removed and batteries are installed in its place."
+      },
+      {
+        "type": "paragraph",
+        "text": "The reality is more integrated."
+      },
+      {
+        "type": "image",
+        "visual": "electric-battery-room",
+        "align": "center",
+        "caption": "Marine batteries depend on integrated cooling, fire protection, power electronics and energy management."
+      },
+      {
+        "type": "paragraph",
+        "text": "The vessel needs:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Battery storage.",
+          "Propulsion motors.",
+          "Power electronics.",
+          "Cooling.",
+          "Fire protection.",
+          "Energy management.",
+          "Charging interfaces.",
+          "Control systems.",
+          "Redundancy."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The port needs:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grid capacity.",
+          "Transformers.",
+          "High voltage infrastructure.",
+          "Charging equipment.",
+          "Energy storage.",
+          "Connection management.",
+          "Operational planning."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "And the operator needs to know whether the vessel can recharge within the actual commercial schedule."
+      },
+      {
+        "type": "paragraph",
+        "text": "That means electrification should not begin with the question:"
+      },
+      {
+        "type": "paragraph",
+        "text": "How big should the battery be?",
+        "emphasis": [
+          "How big should the battery be?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It should begin with:"
+      },
+      {
+        "type": "paragraph",
+        "text": "How does energy move through the entire operation?",
+        "emphasis": [
+          "How does energy move through the entire operation?"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Route Decides the Technology",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "This is also why electric propulsion makes enormous sense for some vessels and very little sense for others."
+      },
+      {
+        "type": "paragraph",
+        "text": "The International Chamber of Shipping identifies short and predictable routes with regular charging opportunities as the strongest current application for fully electric propulsion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deep sea vessels are different."
+      },
+      {
+        "type": "paragraph",
+        "text": "Weight, space and energy density requirements make batteries far more useful today as part of hybrid energy systems rather than as the sole source of propulsion for long ocean passages."
+      },
+      {
+        "type": "paragraph",
+        "text": "That distinction is important."
+      },
+      {
+        "type": "paragraph",
+        "text": "A ferry repeating the same route twenty times a day."
+      },
+      {
+        "type": "paragraph",
+        "text": "A harbour tug operating within a defined port."
+      },
+      {
+        "type": "paragraph",
+        "text": "A crew transfer vessel servicing offshore infrastructure."
+      },
+      {
+        "type": "paragraph",
+        "text": "A workboat returning to the same base every night."
+      },
+      {
+        "type": "paragraph",
+        "text": "These are energy problems that can potentially be designed around predictable charging."
+      },
+      {
+        "type": "paragraph",
+        "text": "A vessel crossing an ocean for weeks is not."
+      },
+      {
+        "type": "paragraph",
+        "text": "The mistake is treating electrification as one universal technology decision."
+      },
+      {
+        "type": "paragraph",
+        "text": "The operating profile decides whether it works.",
+        "emphasis": [
+          "The operating profile decides whether it works."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Hybrid Is Not a Failure to Go Electric",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "There is also a tendency to treat hybrid propulsion as an intermediate step toward something better."
+      },
+      {
+        "type": "paragraph",
+        "text": "That misses some of its operational value."
+      },
+      {
+        "type": "paragraph",
+        "text": "IMO’s GreenVoyage2050 programme notes that battery hybridization can allow engines to operate closer to efficient load ranges, provide additional power during peaks and enable battery operation during manoeuvring, standby or port activity."
+      },
+      {
+        "type": "image",
+        "visual": "electric-hybrid-monitoring",
+        "align": "right",
+        "caption": "Power management connects battery storage, engines and shore supply around changing operational demand."
+      },
+      {
+        "type": "paragraph",
+        "text": "For some vessels, that may be the stronger engineering decision."
+      },
+      {
+        "type": "paragraph",
+        "text": "Batteries can handle transient demand."
+      },
+      {
+        "type": "paragraph",
+        "text": "Engines can handle sustained energy requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shore power can reduce fuel use while alongside."
+      },
+      {
+        "type": "paragraph",
+        "text": "Power management systems can decide where energy is best coming from at any moment."
+      },
+      {
+        "type": "paragraph",
+        "text": "The point is not to maximize the amount of battery onboard."
+      },
+      {
+        "type": "paragraph",
+        "text": "The point is to build the most effective energy system for the operation."
+      }
+    ]
+  },
+  {
+    "title": "Ports Are Becoming Part of Vessel Design",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "This may be the most important shift."
+      },
+      {
+        "type": "paragraph",
+        "text": "Historically, naval architects could design a vessel largely around what happened onboard."
+      },
+      {
+        "type": "image",
+        "visual": "electric-port-infrastructure",
+        "align": "center",
+        "caption": "The berth, the grid and the vessel increasingly form one connected energy system."
+      },
+      {
+        "type": "paragraph",
+        "text": "Electrification increasingly extends the system beyond the hull."
+      },
+      {
+        "type": "paragraph",
+        "text": "Charging location affects battery sizing."
+      },
+      {
+        "type": "paragraph",
+        "text": "Grid capacity affects turnaround time."
+      },
+      {
+        "type": "paragraph",
+        "text": "Turnaround time affects vessel scheduling."
+      },
+      {
+        "type": "paragraph",
+        "text": "Charging power affects electrical architecture."
+      },
+      {
+        "type": "paragraph",
+        "text": "The availability of renewable electricity affects actual emissions performance."
+      },
+      {
+        "type": "paragraph",
+        "text": "And redundancy ashore may become just as important as redundancy onboard."
+      },
+      {
+        "type": "paragraph",
+        "text": "The 2026 IMO supported Sea of Marmara study explicitly recommended expansion of high voltage grid connections and shoreside charging infrastructure, alongside greater integration between transport and energy planning."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is a significant change."
+      },
+      {
+        "type": "paragraph",
+        "text": "The port is becoming part of the propulsion system.",
+        "emphasis": [
+          "The port is becoming part of the propulsion system."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "And the Rules Are Catching Up",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "As battery systems become more important onboard ships, regulators are also developing the safety framework around them."
+      },
+      {
+        "type": "paragraph",
+        "text": "In January 2026, IMO agreed a work programme covering new safety rules for lithium ion batteries and swappable battery containers on ships."
+      },
+      {
+        "type": "paragraph",
+        "text": "The roadmap includes work toward allowing batteries to serve as a ship’s main source of electrical power under SOLAS requirements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Safety remains critical."
+      },
+      {
+        "type": "paragraph",
+        "text": "Marine battery installations have to account for risks including thermal runaway, fire, ventilation, isolation and emergency response."
+      },
+      {
+        "type": "paragraph",
+        "text": "As vessel electrification becomes more mainstream, these considerations will increasingly move from specialist projects into normal vessel design practice."
+      }
+    ]
+  },
+  {
+    "title": "The Global Ocean View",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "The Vessel Is Only Half the System."
+      },
+      {
+        "type": "paragraph",
+        "text": "Marine electrification should not begin with a battery catalogue."
+      },
+      {
+        "type": "paragraph",
+        "text": "It should begin with the operation."
+      },
+      {
+        "type": "list",
+        "items": [
+          "How long is the route?",
+          "How much power does the vessel actually require?",
+          "How long is it alongside?",
+          "How much charging capacity exists there?",
+          "What happens if the grid connection is unavailable?",
+          "Can energy storage ashore smooth peak demand?",
+          "Does the vessel need full electric propulsion?",
+          "Would hybrid deliver a better commercial outcome?",
+          "What happens as the fleet grows?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Those questions need to be answered together."
+      },
+      {
+        "type": "paragraph",
+        "text": "Because there is little value in designing an extraordinary electric vessel that cannot be charged within the operating schedule."
+      },
+      {
+        "type": "paragraph",
+        "text": "And there is little value in building expensive charging infrastructure without understanding the vessels that will depend on it."
+      },
+      {
+        "type": "subheading",
+        "text": "Electrification is not a vessel project."
+      },
+      {
+        "type": "subheading",
+        "text": "It is an energy system project."
+      },
+      {
+        "type": "paragraph",
+        "text": "The strongest solutions will connect vessel design, onboard power, shore infrastructure and real operating requirements from the beginning."
+      }
+    ]
+  },
+  {
+    "title": "What We’re Watching",
+    "blocks": [
+      {
+        "type": "subheading",
+        "text": "Port Grid Capacity"
+      },
+      {
+        "type": "paragraph",
+        "text": "Can electrical infrastructure expand quickly enough to support growing commercial electric fleets?"
+      },
+      {
+        "type": "subheading",
+        "text": "Mobile Energy Storage"
+      },
+      {
+        "type": "paragraph",
+        "text": "Will containerised battery systems become a common bridge where permanent grid upgrades lag vessel deployment?"
+      },
+      {
+        "type": "subheading",
+        "text": "Electric Workboats"
+      },
+      {
+        "type": "paragraph",
+        "text": "Harbour craft, tugs and crew transfer vessels may become some of the most important real world proving grounds for full electrification."
+      },
+      {
+        "type": "subheading",
+        "text": "Hybrid Architecture"
+      },
+      {
+        "type": "paragraph",
+        "text": "Will batteries increasingly become standard components of vessel power systems even where full electric propulsion is impractical?"
+      },
+      {
+        "type": "subheading",
+        "text": "Charging Standards"
+      },
+      {
+        "type": "paragraph",
+        "text": "Greater standardisation could become essential as more ports serve vessels from multiple operators and manufacturers."
+      },
+      {
+        "type": "subheading",
+        "text": "Fleet Scale"
+      },
+      {
+        "type": "paragraph",
+        "text": "One electric vessel can often be accommodated."
+      },
+      {
+        "type": "paragraph",
+        "text": "The harder question is what happens when ten arrive at the berth."
+      }
+    ]
+  },
+  {
+    "title": "The Bottom Line",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Marine electrification has crossed an important threshold."
+      },
+      {
+        "type": "paragraph",
+        "text": "For the right operating profiles, the question is increasingly no longer whether battery electric vessels can work."
+      },
+      {
+        "type": "paragraph",
+        "text": "They can."
+      },
+      {
+        "type": "paragraph",
+        "text": "The harder question is whether the surrounding infrastructure can support them commercially."
+      },
+      {
+        "type": "paragraph",
+        "text": "The next generation of electric marine operations will have to solve both sides of the equation."
+      },
+      {
+        "type": "paragraph",
+        "text": "The vessel.",
+        "emphasis": [
+          "The vessel."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "And everything required to keep it moving.",
+        "emphasis": [
+          "And everything required to keep it moving."
+        ]
+      }
+    ]
+  }
+]
